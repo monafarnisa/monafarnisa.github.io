@@ -22,7 +22,6 @@
       <a href="#about" class="navbar-logo">Mona Farnisa</a>
       <nav class="navbar-nav">
         <a href="#about">About</a>
-        <a href="#skills">Skills</a>
         <a href="#work">Work</a>
         <a href="#projects">Projects &amp; Visualizations</a>
         <a href="#publications">Publications</a>
@@ -82,96 +81,52 @@
         </div>
       </section>
 
-      <!-- Skills / Toolbox -->
-      <section id="skills" class="section">
-        <div class="container">
-          <h2><span class="section-num">01</span> Toolbox</h2>
-          <p class="section-blurb">Combining environmental science training with geospatial engineering. Python, R, and ArcGIS are my core stack.</p>
-          <div class="toolbox-grid">
-            <div class="tool-group">
-              <h3>Languages</h3>
-              <ul>
-                <li>Python</li>
-                <li>R</li>
-                <li>SQL</li>
-              </ul>
-            </div>
-            <div class="tool-group">
-              <h3>Geospatial</h3>
-              <ul>
-                <li>ArcGIS · QGIS</li>
-                <li>GeoPandas · sf · terra</li>
-                <li>Rasterio · Raster processing</li>
-              </ul>
-            </div>
-            <div class="tool-group">
-              <h3>Data &amp; Viz</h3>
-              <ul>
-                <li>Spatial statistics</li>
-                <li>Cartography &amp; mapping</li>
-                <li>ggplot2 · Matplotlib · Plotly</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Work (Selected Projects) -->
+      <!-- Work -->
       <section id="work" class="section">
         <div class="container">
-          <h2><span class="section-num">02</span> Work</h2>
+          <h2><span class="section-num">01</span> Work</h2>
           <p class="section-blurb">How I have used spatial datasets, visualization, and modeling.</p>
 
-          <div class="project-list">
-            <article class="project-card">
-              <div class="project-header">
-                <img src="../images/WWRI_logo.png" alt="Wildfire Resilience Index" class="project-logo" />
-                <span class="project-cats">Wildfire · Geospatial index</span>
-              </div>
+          <div class="work-tiles">
+            <article class="work-tile" style="--c: #c2410c">
+              <p class="work-tag">Wildfire · Geospatial index</p>
               <h3>Wildfire Resilience Index</h3>
-              <p>An index composed of high resolution (90m) spatiotemporal maps assessing wildfire resilience across western U.S. and Canada. We compiled over 100 unique geospatial datasets to assess socio-ecological wildfire resiliency. Data layers spanned domains such as infrastructure, health, vegetation, species, carbon, air, water and more.</p>
-              <div class="project-tools">
-                <code>Python</code><code>R</code><code>QGIS</code><code>GeoPandas</code><code>Spatial aggregation</code>
-              </div>
-              <div class="project-links">
-                <a href="https://wildfireindex.org/" class="project-link" target="_blank" rel="noreferrer">View the Wildfire Resilience Index →</a>
-                <a href="https://knb.ecoinformatics.org/view/doi%3A10.5063%2FF13R0RC0" class="project-link" target="_blank" rel="noreferrer">Data depository →</a>
+              <p>A free, open-access tool that scores wildfire resilience from 0 to 100 for any community or landscape in the western United States and Canada, across domains from infrastructure and communities to water and air. I helped build the high-resolution (90&nbsp;m) spatiotemporal maps, compiling over 100 geospatial datasets spanning infrastructure, health, vegetation, species, carbon, air, water, and more.</p>
+              <p class="work-paper">Paper: Fong et al., <em>An index to assess wildfire resilience across the North American West</em>, One Earth (in review).</p>
+              <div class="work-links">
+                <a href="https://wildfireindex.org/dashboard" target="_blank" rel="noreferrer">View map →</a>
+                <a href="https://wildfireindex.org/" target="_blank" rel="noreferrer">Explore the index →</a>
+                <a href="https://knb.ecoinformatics.org/view/doi%3A10.5063%2FF13R0RC0" target="_blank" rel="noreferrer">Data depository →</a>
               </div>
             </article>
 
-            <article class="project-card">
-              <div class="project-header">
-                <span class="project-emoji">🌾</span>
-                <span class="project-cats">Agriculture · Field experiment</span>
+            <article class="work-tile" style="--c: #c4870f">
+              <p class="work-tag">Climate · Cultural heritage</p>
+              <h3>Wildfire risk to United States cultural resources</h3>
+              <p>The first national-scale assessment of wildfire risk to cultural heritage in the United States. It maps burn hazard for 56,103 National Register of Historic Places listings by resource type and significance, integrating burn-probability models with the places themselves. I led the assessment, worked on the interactive map, and wrote the paper.</p>
+              <p class="work-paper">Paper: Farnisa, Halpern &amp; Fong, <em>Scientific Reports</em> (2026).</p>
+              <div class="work-links">
+                <a href="https://wri-science.github.io/public_publication/publication_htmls/fsim_nps_places/us_interactive_map.html" target="_blank" rel="noreferrer">View map →</a>
+                <a href="https://doi.org/10.1038/s41598-026-52407-9" target="_blank" rel="noreferrer">Read the paper →</a>
               </div>
+            </article>
+
+            <article class="work-tile" style="--c: #0f766e">
+              <p class="work-tag">Agriculture · Field experiment</p>
               <h3>Floral hemp nitrogen responses</h3>
               <p>Field-based analysis of floral hemp responses to nitrogen fertilization in the high desert, combining yield analytics, spatial context, and fertilization tracking.</p>
-              <div class="project-tools">
-                <code>Experimental design</code><code>Mixed data</code><code>Spatial analysis</code><code>Visualization</code>
+              <div class="work-links">
+                <a href="https://doi.org/10.1371/journal.pone.0284537" target="_blank" rel="noreferrer">Read the publication →</a>
               </div>
-              <a href="https://doi.org/10.1371/journal.pone.0284537" class="project-link" target="_blank" rel="noreferrer">Read the publication →</a>
-            </article>
-
-            <article class="project-card">
-              <div class="project-header">
-                <span class="project-emoji">🏛️</span>
-                <span class="project-cats">Climate · Cultural heritage</span>
-              </div>
-              <h3>Wildfire risk to United States cultural resources</h3>
-              <p>First national-scale assessment of wildfire risk to cultural heritage assets in the U.S., integrating burn probability models with 56,103 National Register of Historic Places listings by resource type and significance.</p>
-              <div class="project-tools">
-                <code>Spatial joins</code><code>Risk &amp; exposure</code><code>ArcGIS</code><code>Cartography</code>
-              </div>
-              <a href="https://www.nature.com/articles/s41598-026-52407-9" class="project-link" target="_blank" rel="noreferrer">Read the publication →</a>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- Projects & Code (Coming Soon) -->
-      <section id="projects" class="section projects-coming">
+      <!-- Projects & Visualizations -->
+      <section id="projects" class="section">
         <div class="container">
-          <h2><span class="section-num">03</span> Projects &amp; Visualizations</h2>
+          <h2><span class="section-num">02</span> Projects &amp; Visualizations</h2>
           <p>
             This is a spin-off project from my work on WRI. Poor air quality has negative health outcomes and is an important dimension of public health and policy, especially in relation to wildfires. The Environmental Protection Agency has developed AQI thresholds above which there are increased health risks. AQI greater than 100 aims to represent base-level unhealthy air exposure for sensitive groups, while AQI greater than 300 aims to capture acute hazardous smoke events.
           </p>
@@ -187,31 +142,13 @@
               <a href="https://github.com/monafarnisa/aqi_annual_visual" target="_blank" rel="noreferrer">View code on GitHub →</a>
             </figcaption>
           </figure>
-
-          <div class="coming-soon-grid">
-            <div class="coming-card">
-              <span class="coming-emoji">🐍</span>
-              <h3>Python workflows</h3>
-              <p>GeoPandas pipelines, spatial aggregation scripts, and map automation.</p>
-            </div>
-            <div class="coming-card">
-              <span class="coming-emoji">📊</span>
-              <h3>R spatial analysis</h3>
-              <p>sf, terra, and tidyverse-based reproducible analyses.</p>
-            </div>
-            <div class="coming-card">
-              <span class="coming-emoji">🗺️</span>
-              <h3>ArcGIS &amp; cartography</h3>
-              <p>Map design, symbology, and publication-ready exports.</p>
-            </div>
-          </div>
         </div>
       </section>
 
       <!-- Publications -->
       <section id="publications" class="section">
         <div class="container">
-          <h2><span class="section-num">04</span> Publications</h2>
+          <h2><span class="section-num">03</span> Publications</h2>
           <div class="pub-item">
             <p class="pub-status">Published</p>
             <p><strong>Farnisa MM</strong>, Halpern BS, Fong CR (2026). Wildfire risk to United States cultural resources. <em>Scientific Reports</em>, 16: 21599. <a href="https://doi.org/10.1038/s41598-026-52407-9" target="_blank" rel="noreferrer">DOI link</a>.</p>
@@ -234,7 +171,7 @@
       <!-- Education -->
       <section id="education" class="section">
         <div class="container">
-          <h2><span class="section-num">05</span> Education</h2>
+          <h2><span class="section-num">04</span> Education</h2>
           <div class="education-grid">
             <article class="edu-item">
               <div class="edu-header">
@@ -295,7 +232,7 @@
       <!-- Research & Fieldwork -->
       <section id="research" class="section">
         <div class="container">
-          <h2><span class="section-num">06</span> Research &amp; Fieldwork</h2>
+          <h2><span class="section-num">05</span> Research &amp; Fieldwork</h2>
           <p class="section-blurb">Field-based research and lab work across environmental science.</p>
           <div class="fieldwork-list">
             <article class="fieldwork-item">
